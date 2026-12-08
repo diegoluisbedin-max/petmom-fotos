@@ -14,7 +14,7 @@ else:
     tmat=['banhado a ouro 18k']; seo_t='Berloque Separador Tubo Liso 4 mm Banhado a Ouro 18k'
 desc=(f"<p>Um detalhe pequenino que deixa a sua veneziana com cara de joia montada.</p>\n"
  f"<p>Um tubinho liso de {brilho}, com 4 mm, que passa pela corrente veneziana. Use sozinho no centro do colo, um de cada lado do pingente ou entre os pets da coleção Mini Raças.</p>\n"
- "<p><strong>Importante:</strong> o preço é de <strong>1 separador</strong> (unidade). A corrente e os pingentes das fotos são ilustrativos e vendidos separadamente.</p>\n"
+ "<p><strong>Importante:</strong> o preço é de <strong>1 separador</strong> (unidade). A corrente das fotos é ilustrativa e vendida separadamente.</p>\n"
  f"<p><strong>Por que você vai amar</strong><br>• Minimalista: tubo liso de 4 mm, sem pedras nem gravação.<br>• Segura o pingente no centro: um separador de cada lado.<br>• Você muda a montagem quando quiser.</p>\n"
  f"<p><strong>Detalhes e medidas</strong><br>Material: {mat}<br>Comprimento: 4 mm<br>Diâmetro (aro): 4 mm<br>Uso: somente em corrente veneziana<br>Vendido por unidade<br>Corrente: não acompanha<br>Embalagem: caixinha e cartão PetMom{lig}</p>\n"
  f"<p><strong>Combine com:</strong> <a href=\"{url}\">{cor}</a></p>\n"

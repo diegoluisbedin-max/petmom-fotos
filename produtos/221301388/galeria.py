@@ -8,7 +8,7 @@ sl={'221301388':'berloque-separador-tubo-liso-4-mm-banhado-a-ouro-18k','22130138
 out=f'{R}/{s}/galeria'; os.makedirs(out,exist_ok=True); g=lambda i:f'{out}/{sl}-{i:02d}.jpg'
 f=lambda n:f'{R}/{s}/{s}_{n}.png'
 C.save(C.sq(f('1_capa')),g(1))
-C.faixa(f('2_usando'),g(2),'Imagem ilustrativa: corrente e pingente vendidos separadamente')
+C.faixa(f('2_usando'),g(2),'Imagem ilustrativa: corrente vendida separadamente')
 C.faixa(f('3_corrente'),g(3),'Para usar na corrente veneziana · corrente vendida separadamente')
 C.medidas(f('1_capa'),g(4),'Medidas do separador','Comprimento: 4 mm|Diâmetro (aro): 4 mm|Para corrente veneziana|Vendido por unidade')
 print('\n'.join(g(i) for i in range(1,5)))
